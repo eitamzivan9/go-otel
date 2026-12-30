@@ -1,0 +1,23 @@
+# Example: read every *.log file in ./logs and print the records to the console.
+receivers:
+  filelog:
+    include: [ ./logs/*.log ]
+    start_at: beginning
+
+processors:
+  memory_limiter:
+    check_interval: 1s
+    limit_percentage: 80
+    spike_limit_percentage: 20
+  batch: {}
+
+exporters:
+  debug:
+    verbosity: detailed
+
+service:
+  pipelines:
+    logs:
+      receivers: [filelog]
+      processors: [memory_limiter, batch]
+      exporters: [debug]

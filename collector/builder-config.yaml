@@ -1,0 +1,19 @@
+# OpenTelemetry Collector Builder (OCB) manifest.
+# All component versions must match the builder version (v0.167.0).
+dist:
+  module: go-otel/otelcol-filelog
+  name: otelcol-filelog
+  description: Custom OpenTelemetry Collector with the filelog receiver
+  output_path: ./otelcol-filelog
+
+receivers:
+  - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/receiver/filelogreceiver v0.167.0
+
+processors:
+  - gomod: go.opentelemetry.io/collector/processor/batchprocessor v0.167.0
+  - gomod: go.opentelemetry.io/collector/processor/memorylimiterprocessor v0.167.0
+
+exporters:
+  - gomod: go.opentelemetry.io/collector/exporter/debugexporter v0.167.0
+  - gomod: go.opentelemetry.io/collector/exporter/otlpexporter v0.167.0
+  - gomod: go.opentelemetry.io/collector/exporter/otlphttpexporter v0.167.0
