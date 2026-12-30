@@ -5,6 +5,8 @@ module go-otel/otelcol-filelog
 go 1.26.0
 
 require (
+	github.com/open-telemetry/opentelemetry-collector-contrib/extension/storage/filestorage v0.167.0
+	github.com/open-telemetry/opentelemetry-collector-contrib/processor/resourceprocessor v0.167.0
 	github.com/open-telemetry/opentelemetry-collector-contrib/receiver/filelogreceiver v0.167.0
 	go.opentelemetry.io/collector/component v1.73.0
 	go.opentelemetry.io/collector/confmap v1.73.0
@@ -108,6 +110,7 @@ require (
 	github.com/valyala/fastjson v1.6.10 // indirect
 	github.com/x448/float16 v0.8.4 // indirect
 	github.com/yusufpapurcu/wmi v1.2.4 // indirect
+	go.etcd.io/bbolt v1.5.0 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.2 // indirect
 	go.opentelemetry.io/collector/client v1.73.0 // indirect
 	go.opentelemetry.io/collector/component/componentstatus v0.167.0 // indirect

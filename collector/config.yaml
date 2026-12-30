@@ -1,14 +1,27 @@
 # Example: read every *.log file in ./logs and print the records to the console.
+extensions:
+  # Saves the filelog read position on disk, so a restart does not re-read old lines.
+  file_storage:
+    directory: ./storage
+    create_directory: true
+
 receivers:
   filelog:
     include: [ ./logs/*.log ]
     start_at: beginning
+    storage: file_storage
 
 processors:
   memory_limiter:
     check_interval: 1s
     limit_percentage: 80
     spike_limit_percentage: 20
+  # Adds attributes that describe where the logs come from.
+  resource:
+    attributes:
+      - key: service.name
+        value: my-app
+        action: upsert
   batch: {}
 
 exporters:
@@ -16,8 +29,9 @@ exporters:
     verbosity: detailed
 
 service:
+  extensions: [file_storage]
   pipelines:
     logs:
       receivers: [filelog]
-      processors: [memory_limiter, batch]
+      processors: [memory_limiter, resource, batch]
       exporters: [debug]

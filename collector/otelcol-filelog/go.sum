@@ -22,6 +22,8 @@ github.com/Microsoft/go-winio v0.6.4 h1:kJF2pamtYCWXf0xAT8sAkwKC0pMl2HYBrRPHAqyU
 github.com/Microsoft/go-winio v0.6.4/go.mod h1:1xl5JXG4ze/m74GH6Dc4Mwxfc3VL5siRVQjIAlHH07U=
 github.com/NYTimes/gziphandler v1.1.1 h1:ZUDjpQae29j0ryrS0u/B8HZfJBtBQHjqw2rQ2cqUQ3I=
 github.com/NYTimes/gziphandler v1.1.1/go.mod h1:n/CVRwUEOgIxrgPvAQhUUr9oeUtvrhMomdKFjzJNB0c=
+github.com/aclements/go-moremath v0.0.0-20210112150236-f10218a38794 h1:xlwdaKcTNVW4PtpQb8aKA4Pjy0CdJHEqvFbAnvR5m2g=
+github.com/aclements/go-moremath v0.0.0-20210112150236-f10218a38794/go.mod h1:7e+I0LQFUI9AXWxOfsQROs9xPhoJtbsyWcjJqDd4KPY=
 github.com/ajstarks/svgo v0.0.0-20211024235047-1546f124cd8b h1:slYM766cy2nI3BwyRiyQj/Ud48djTMtMebDqepE95rw=
 github.com/ajstarks/svgo v0.0.0-20211024235047-1546f124cd8b/go.mod h1:1KcenG0jGWcpt8ov532z81sp/kMMUG485J2InIOyADM=
 github.com/alecthomas/kingpin/v2 v2.4.0 h1:f48lwail6p8zpO1bC4TxtqACaGqHYA22qkHjHpqDjYY=
@@ -279,6 +281,8 @@ github.com/mxk/go-flowrate v0.0.0-20140419014527-cca7078d478f h1:y5//uYreIhSUg3J
 github.com/mxk/go-flowrate v0.0.0-20140419014527-cca7078d478f/go.mod h1:ZdcZmHo+o7JKHSa8/e818NopupXU1YMK5fe1lsApnBw=
 github.com/open-telemetry/opentelemetry-collector-contrib/extension/storage v0.167.0 h1:8KlhwUrCq6hGMmszt1eEP+ZQeFopKLQdsDuOluRAtnc=
 github.com/open-telemetry/opentelemetry-collector-contrib/extension/storage v0.167.0/go.mod h1:IubUXkFd5tUOtTS+ushboC4gEjCKCH+G/F7iwF+vsiE=
+github.com/open-telemetry/opentelemetry-collector-contrib/extension/storage/filestorage v0.167.0 h1:3/+4Moc3Amk5LQ0sd499TTzUEPefqcn5wy8c7sXK510=
+github.com/open-telemetry/opentelemetry-collector-contrib/extension/storage/filestorage v0.167.0/go.mod h1:V+zTzH/6F554UAz8q3gk0p2R9+XKxsz+edbx+QVigy8=
 github.com/open-telemetry/opentelemetry-collector-contrib/internal/common v0.167.0 h1:BJFaD+ZUCGI+pYJ9yx0uY8oRlUuglgd1r3Ak7/EU0AE=
 github.com/open-telemetry/opentelemetry-collector-contrib/internal/common v0.167.0/go.mod h1:WOE/ASAiqzxJhlHrRWn5Tq8/rOs2P8FQCSAudxq2M+g=
 github.com/open-telemetry/opentelemetry-collector-contrib/internal/coreinternal v0.167.0 h1:GNiZvutH8zXj4lduQC8LKBlE22C6oaAGvdEli+bFxrI=
@@ -291,6 +295,8 @@ github.com/open-telemetry/opentelemetry-collector-contrib/pkg/semconvtest v0.167
 github.com/open-telemetry/opentelemetry-collector-contrib/pkg/semconvtest v0.167.0/go.mod h1:kLDzA9pZdoNdub/GfvK3HpOa38VSXveA4sSEgpbS5eA=
 github.com/open-telemetry/opentelemetry-collector-contrib/pkg/stanza v0.167.0 h1:+z6b9voHO3sRwsyA2vJFnyjJZEWQ2obc1Men3MmIkzk=
 github.com/open-telemetry/opentelemetry-collector-contrib/pkg/stanza v0.167.0/go.mod h1:IEHRtyD1eYa+cAwvhchQe62bKe8Olg70fsv6eDTGJ3E=
+github.com/open-telemetry/opentelemetry-collector-contrib/processor/resourceprocessor v0.167.0 h1:5NVYDB0pxBl/+M4t3TXsP8bLZVv6I0D+NcZ2yOLJcAk=
+github.com/open-telemetry/opentelemetry-collector-contrib/processor/resourceprocessor v0.167.0/go.mod h1:8hJkJUWVCy4Nb47BkIXfA9wRg9/kkRWALMrPkamF3TU=
 github.com/open-telemetry/opentelemetry-collector-contrib/receiver/filelogreceiver v0.167.0 h1:m1jy9Xufju5M8Vk+7DPKryucco39/ck5gnrJoGrSZpY=
 github.com/open-telemetry/opentelemetry-collector-contrib/receiver/filelogreceiver v0.167.0/go.mod h1:uYGU44KRys7GKz2oaBI8TAR4klJ5Bufh+ab/X9xeOWc=
 github.com/opencontainers/go-digest v1.0.0 h1:apOUWs51W5PlhuyGyz9FCeeBIOUDA/6nW8Oi/yOhh5U=
@@ -364,6 +370,10 @@ github.com/yusufpapurcu/wmi v1.2.4 h1:zFUKzehAFReQwLys1b/iSMl+JQGSCSjtVqQn9bBrPo
 github.com/yusufpapurcu/wmi v1.2.4/go.mod h1:SBZ9tNy3G9/m5Oi98Zks0QjeHVDvuK0qfxQmPyzfmi0=
 go.elastic.co/go-licence-detector v0.10.0 h1:B/SQPnz1gFJMcqogZPhgmq9RSOrHPnlQ0csxjUZnsW0=
 go.elastic.co/go-licence-detector v0.10.0/go.mod h1:NW7froix26ua2Mdkgc4F01QNytOZtcks7PHYtI9x5iQ=
+go.etcd.io/bbolt v1.5.0 h1:S7GAl7Fxv12yohbwFfIbQCGDWbQbtDGPET4P/bD4lxU=
+go.etcd.io/bbolt v1.5.0/go.mod h1:mkltfYE5aUHQxUct9N9V+Kp7aSjFqjgrhcXIS70Lrdk=
+go.etcd.io/gofail v0.2.0 h1:p19drv16FKK345a09a1iubchlw/vmRuksmRzgBIGjcA=
+go.etcd.io/gofail v0.2.0/go.mod h1:nL3ILMGfkXTekKI3clMBNazKnjUZjYLKmBHzsVAnC1o=
 go.opentelemetry.io/auto/sdk v1.2.2 h1:ErNn7NW2t1F9CFBLb9iyPMyLRbcEd07l5m/StCe9AEE=
 go.opentelemetry.io/auto/sdk v1.2.2/go.mod h1:Ca3X8ec6gdTYjAirla//dnp05ECtQPfN4Ut74OJLVsQ=
 go.opentelemetry.io/collector/client v1.73.0 h1:Sw0WRjxSz+M0AN3yZDELN6AMNYTg3lj3COfncUqw3w4=
@@ -629,6 +639,8 @@ golang.org/x/net v0.64.0 h1:53ifrhEzp+ONK30skBCpjs0ucZyn/eIpWUhqQQjrFNM=
 golang.org/x/net v0.64.0/go.mod h1:gOcQcV4PHo2QhD63hJ2d6hB5KrznRWNqYXmFsfIVSWc=
 golang.org/x/oauth2 v0.38.0 h1:uW7XQbcu1eoiQS7uMJvLOjPMl04bTbmY1VeRPxvbspI=
 golang.org/x/oauth2 v0.38.0/go.mod h1:IxwZNxUULJmpBFf9K/9NTMSIfZZuvuTy1gGxhigP/58=
+golang.org/x/perf v0.0.0-20250813145418-2f7363a06fe1 h1:stGRioFgvBd3x8HoGVg9bb41lLTWLjBMFT/dMB7f4mQ=
+golang.org/x/perf v0.0.0-20250813145418-2f7363a06fe1/go.mod h1:rjfRjhHXb3XNVh/9i5Jr2tXoTd0vOlZN5rzsM8cQE6k=
 golang.org/x/sync v0.25.0 h1:dJnifr0nMV8/SBnBvdo4eSGGnrc3O4FFx6IqvtLcmRs=
 golang.org/x/sync v0.25.0/go.mod h1:sUUOizhqBxiL6pEWpqNLUiaJn1ShEbZ6BBqskPbjZm0=
 golang.org/x/sys v0.0.0-20190916202348-b4ddaad3f8a3/go.mod h1:h1NjWce9XRLGQEsW7wpKNCjG9DtNlClVuFLEZdDNbEs=

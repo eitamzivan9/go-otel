@@ -6,12 +6,18 @@ dist:
   description: Custom OpenTelemetry Collector with the filelog receiver
   output_path: ./otelcol-filelog
 
+extensions:
+  # Provides the "file_storage" extension.
+  - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/extension/storage/filestorage v0.167.0
+
 receivers:
   - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/receiver/filelogreceiver v0.167.0
 
 processors:
   - gomod: go.opentelemetry.io/collector/processor/batchprocessor v0.167.0
   - gomod: go.opentelemetry.io/collector/processor/memorylimiterprocessor v0.167.0
+  # Provides the "resource" processor.
+  - gomod: github.com/open-telemetry/opentelemetry-collector-contrib/processor/resourceprocessor v0.167.0
 
 exporters:
   - gomod: go.opentelemetry.io/collector/exporter/debugexporter v0.167.0
